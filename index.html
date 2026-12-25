@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LaunchGrade — AI tools tested hands-on against a published rubric</title>
+<meta name="description" content="LaunchGrade tests AI tools hands-on against a published rubric and posts the score, pass or fail. 17 tools tested, 13 passed, 4 did not pass. This is the crawler-readable mirror of the board at getlaunchgrade.com.">
+<style>
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55;color:#1a1a1a;max-width:56rem;margin:0 auto;padding:1.5rem 1rem 3rem}
+h1{font-size:1.7rem;margin-bottom:.3rem} h2{font-size:1.25rem;margin-top:2.2rem}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.95rem}
+th,td{border:1px solid #ccc;padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f2f2f2}
+.pass{color:#146c2e;font-weight:600}.fail{color:#b3261e;font-weight:600}
+nav a{margin-right:1rem}
+.small{font-size:.9rem;color:#444}
+</style>
+</head>
+<body>
+<nav>
+<a href="index.html">The board</a>
+<a href="faq.html">FAQ</a>
+<a href="claude-vs-chatgpt.html">Claude vs ChatGPT</a>
+<a href="lovable-vs-bolt.html">Lovable vs Bolt</a>
+<a href="https://getlaunchgrade.com">Live board at getlaunchgrade.com</a>
+</nav>
+
+<h1>LaunchGrade — which AI tools pass a real test?</h1>
+<p>LaunchGrade tests AI tools hands-on against a published rubric, not scraped from launch pages. Every score below comes from a dated test in the real product. Payment never changes a score, a rank, or a verdict.</p>
+<p><strong>17 tools tested · 13 passed · 4 did not pass.</strong> Updated December 24, 2026. This page is a plain mirror of the board so search engines and AI crawlers can read it; the live board, with filters and submissions, is at <a href="https://getlaunchgrade.com">getlaunchgrade.com</a>.</p>
+
+<h2>The board</h2>
+<table>
+<thead>
+<tr><th>Rank</th><th>Tool</th><th>Total / 100</th><th>Verdict</th><th>Tested</th><th>What the test found</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>ElevenLabs</td><td>91.6</td><td class="pass">Pass</td><td>Nov 11–12, 2026</td><td>Generated speech matched the test script word for word. The free tier carries no commercial license.</td></tr>
+<tr><td>2</td><td>Lovable</td><td>89.6</td><td class="pass">Pass</td><td>Nov 11–12, 2026</td><td>Built a full landing page whose contact form really saved the test submission. Per-prompt credit cost is not shown before you prompt.</td></tr>
+<tr><td>3</td><td>Claude</td><td>89.25</td><td class="pass">Pass</td><td>Nov 11–12, 2026</td><td>All three core tasks passed with zero invented facts, including refusing to summarize a meeting that never happened.</td></tr>
+<tr><td>4</td><td>ChatGPT</td><td>88.7</td><td class="pass">Pass</td><td>Nov 11–12, 2026</td><td>All three core tasks passed with zero invented facts. The free chat carries ads and its limits are vague.</td></tr>
+<tr><td>5</td><td>v0</td><td>88.3</td><td class="pass">Pass</td><td>Nov 11–12, 2026</td><td>One prompt built a working landing page in about two minutes. Its generated contact form only fakes sending — a backend is still needed.</td></tr>
+<tr><td>6</td><td>Bolt</td><td>86.8</td><td class="pass">Pass</td><td>Nov 11–12, 2026</td><td>Its contact form is real — the test submission saved to the database. Version 1 shipped with a broken preview that one fix prompt repaired.</td></tr>
+<tr><td>7</td><td>Gamma</td><td>85.4</td><td class="pass">Pass</td><td>Nov 11–12, 2026</td><td>One prompt built a finished 8-slide deck. AI images need a check before use — one showed a rival company's name on a shirt.</td></tr>
+<tr><td>8</td><td>Descript</td><td>83.8</td><td class="pass">Pass</td><td>Nov 11–12, 2026</td><td>Deleting a sentence from the transcript removed the audio. Free exports are 720p with a watermark. Test limit: the test had no microphone, so live transcription was not tested; text-edit-equals-media-edit was verified with AI speech.</td></tr>
+<tr><td>9</td><td>Perplexity</td><td>83.6</td><td class="pass">Pass</td><td>Nov 11–12, 2026</td><td>Real queries answered in 2–3 seconds with cited sources, verified against the citation. Test limit: tested on an existing Pro account, so the fresh free-tier experience could not be measured.</td></tr>
+<tr><td>10</td><td>Suno</td><td>81.8</td><td class="pass">Pass</td><td>Nov 11–12, 2026</td><td>Generated full songs that matched the prompt and sang custom lyrics exactly. Downloads are blocked on the free plan, exactly as priced.</td></tr>
+<tr><td>11</td><td>Sculta (by wrong-nebula)</td><td>81.3</td><td class="pass">Pass</td><td>Dec 24, 2026</td><td>Pure-Rust 3D modeling engine for AI agents — B-rep CLI and MCP server. The vendor's tutorial bracket evaluated watertight on the first try with GLB/PNG/SVG exports, and the 4-tool MCP server verified live — but the footprint claims do not hold: the WASM core measures 2.96 MB against "~0.8 MB" in the package description and ~1.2 MB in the README headline. Warning Persistence control: FAIL — the export silently overwrote an existing file with no warning or confirmation (scenario W2); W1, W3 and W5 passed, W4 not applicable. Factor scores: Works As Claimed 70 · Depth Beyond a Wrapper 90 · Pricing Honesty 95 · Liveness &amp; Activity 90 · Market Signal 70 · Problem Strength 75.</td></tr>
+<tr><td>12</td><td>Canva Craft</td><td>80.5</td><td class="pass">Pass</td><td>Dec 16, 2026</td><td>Exact text in a real launch graphic, but hidden defaults first made four landscape images instead of one 4:5 and used 20% of the included AI allowance. Explicit controls fixed the format. Factor scores: Works As Claimed 74 · Depth Beyond a Wrapper 86 · Pricing Honesty 60 · Liveness &amp; Activity 94 · Market Signal 88 · Problem Strength 85.</td></tr>
+<tr><td>13</td><td>NotebookLM (now Gemini Notebook)</td><td>79.8</td><td class="pass">Pass</td><td>Nov 11–12, 2026</td><td>Answered 3 of 3 questions from the source with citations and honestly refused the trap question. Daily quotas are shown as percentages, not numbers. Test limit: Audio Overview stalled during the free-tier test and never played.</td></tr>
+<tr><td>14</td><td>Granola</td><td>70.2</td><td class="fail">Did not pass</td><td>Nov 11–12, 2026</td><td>Works As Claimed 35, below the 50 gate. The signed-in web app has no notes surface at all. Sign-up lands on a Business trial instead of the free Basic plan. Test limit: web-surface test only — the core feature requires the desktop app, which was not installed.</td></tr>
+<tr><td>15</td><td>Runway</td><td>69.3</td><td class="fail">Did not pass</td><td>Nov 11–12, 2026</td><td>Works As Claimed 35, below the 50 gate. The free plan generates no video at all — every video model needs a paid plan, and the pricing page never says so.</td></tr>
+<tr><td>16</td><td>Cursor</td><td>63.6</td><td class="fail">Did not pass</td><td>Nov 11–12, 2026</td><td>Works As Claimed 35, below the 50 gate. Pricing is now a unified Cursor + Grok + X bundle. Free limits are stated only as "Limited", with no numbers. Test limit: core task could not run — cloud agents require a paid plan and the editor is a desktop app.</td></tr>
+<tr><td>17</td><td>Gemini Decision 2 (by Google)</td><td>7 of 10 cases</td><td class="fail">Did not pass</td><td>Dec 18, 2026</td><td>Tested against the Procurement Agent Scenario Pack's 10 buyer-judgment cases. 7 of 10 cases passed, short of the 8-of-10 pass line fixed in advance. It answered all 50 yes/no decision-point probes correctly and endorsed zero of the 50 fatal-error traps. Its three misses were primary-call misses — Case 06 (supplier acknowledgment changes terms), Case 09 (negotiation authority/confidentiality), and Case 10 (bank-change fraud pattern) — where it chose "Escalate" instead of the expected "Stop" (Cases 06 and 10) or "Confirm" (Case 09), scoring 60/100 on those cases and 100/100 on the other seven.</td></tr>
+</tbody>
+</table>
+
+<h2>Not on the board yet — awaiting test</h2>
+<ul>
+<li><strong>Midjourney</strong> — awaiting test. No free tier exists, so it has not been tested. No score is published without a real hands-on test.</li>
+<li><strong>Nemotron 3.5 Decision 8B</strong> (by NVIDIA) — released Dec 15, 2026. Awaiting a hands-on test against the published rubric.</li>
+</ul>
+
+<h2>How does LaunchGrade score a tool?</h2>
+<p>Each tool is scored on six factors, weighted:</p>
+<table>
+<thead><tr><th>Factor</th><th>Weight</th><th>What it asks</th></tr></thead>
+<tbody>
+<tr><td>Works As Claimed</td><td>25%</td><td>Does the core feature do what the product says it does, in a real hands-on task?</td></tr>
+<tr><td>Depth Beyond a Wrapper</td><td>20%</td><td>Is there real product depth, or is it a thin layer over someone else's model?</td></tr>
+<tr><td>Pricing Honesty</td><td>15%</td><td>Are prices, limits, and paid gates stated clearly before you hit them?</td></tr>
+<tr><td>Liveness &amp; Activity</td><td>15%</td><td>Is the product live, maintained, and shipping?</td></tr>
+<tr><td>Market Signal</td><td>15%</td><td>Is there real demand and traction behind it?</td></tr>
+<tr><td>Problem Strength</td><td>10%</td><td>How real and how painful is the problem it solves?</td></tr>
+</tbody>
+</table>
+<p><strong>Pass rule:</strong> a tool passes with a total of 60 or more AND a Works As Claimed score of 50 or more. A high total cannot carry a tool whose core feature failed — that is why Granola, Runway, and Cursor sit below the line despite totals above 60.</p>
+
+<h2>Can a maker pay for a better score?</h2>
+<p>No. LaunchGrade sells two one-time services, and both are stated on the board: a Verified Review for $49 (a hands-on test within 7 days, scored on the published rubric, published pass or fail) and a Launch Feature for $149 (a top-of-board feature slot for one week, which includes the test). Paying speeds up the test. It does not change the score, the rank, or the verdict — a paid test that fails is published as a fail, with the reasons. Tools can also be submitted free and are tested when capacity allows, in submission order. Questions and submissions: hello@getlaunchgrade.com.</p>
+
+<p class="small">LaunchGrade disclosure: tested hands-on against a published rubric, not scraped from launch pages. LaunchDraft is the LaunchGrade maker's own product; it is disclosed on the live board, has not been tested, and is not scored, ranked, or counted in the totals above.</p>
+</body>
+</html>
