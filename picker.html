@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LaunchGrade Picker — which tested AI tool fits your job?</title>
+<meta name="description" content="Pick a job and the LaunchGrade Picker answers from hands-on test records only: best pick, runner-up, and one to avoid, each with its score and test note. Jobs with no test on file get 'not tested yet', never a guess. 17 tools tested, 13 passed, 4 did not pass.">
+<style>
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55;color:#1a1a1a;max-width:56rem;margin:0 auto;padding:1.5rem 1rem 3rem}
+h1{font-size:1.6rem;margin-bottom:.3rem} h2{font-size:1.2rem;margin-top:2.2rem}
+nav a{margin-right:1rem}
+.pick{border:1px solid #ccc;border-left:4px solid #146c2e;padding:.6rem .9rem;margin:.6rem 0}
+.pick.ru{border-left-color:#666}
+.pick.avoid{border-left-color:#b3261e}
+.pick.none{border-left-color:#999;border-style:dashed}
+.pick p{margin:.25rem 0}
+.tag{font-size:.8rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#444}
+.score{font-weight:700}
+.pass{color:#146c2e;font-weight:600}.fail{color:#b3261e;font-weight:600}
+.small{font-size:.9rem;color:#444}
+section.task{padding:.4rem .6rem;margin:0 -.6rem}
+section.task.hl{background:#fffbe6;outline:2px solid #e6c200}
+select,button{font-size:1rem;padding:.45rem .6rem;margin:.3rem .3rem .3rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.95rem}
+th,td{border:1px solid #ccc;padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f2f2f2}
+</style>
+</head>
+<body>
+<nav>
+<a href="index.html">The board</a>
+<a href="picker.html">Picker</a>
+<a href="faq.html">FAQ</a>
+<a href="claude-vs-chatgpt.html">Claude vs ChatGPT</a>
+<a href="lovable-vs-bolt.html">Lovable vs Bolt</a>
+<a href="https://getlaunchgrade.com">Live board at getlaunchgrade.com</a>
+</nav>
+
+<h1>Which AI tool should you pick for the job in front of you?</h1>
+<p>The LaunchGrade Picker answers from one source only: LaunchGrade's hands-on test records. Every pick below names the tool, its score, its verdict, the test date, and what the test actually found. If no tool has been tested for a job, the Picker says <strong>not tested yet</strong> — it never fills the gap with a guess, and it never presents an untested tool as a tested one.</p>
+<p><strong>The board behind the Picker: 17 tools tested · 13 passed · 4 did not pass.</strong> Updated December 24, 2026. Payment never changes a score, a rank, or a pick. The Picker carries no affiliate links and no paid placement. The full records are on the <a href="index.html">board page</a>.</p>
+
+<h2>Pick your job</h2>
+<p>
+<select id="taskpick" aria-label="Choose a job">
+<option value="task-assistant">Write, draft, and answer questions with a general AI assistant</option>
+<option value="task-landing">Build a landing page or website from a prompt</option>
+<option value="task-research">Research a topic and get answers with sources</option>
+<option value="task-docs">Answer questions from my own documents</option>
+<option value="task-voice">Turn text into spoken voice</option>
+<option value="task-slides">Make a presentation or slide deck</option>
+<option value="task-editav">Edit audio or video by editing the text</option>
+<option value="task-music">Generate a song or music track</option>
+<option value="task-design">Design a graphic, such as a launch or social image</option>
+<option value="task-3d">Model 3D parts with an AI-agent tool</option>
+<option value="task-meeting">Take meeting notes automatically</option>
+<option value="task-videogen">Generate video from a prompt</option>
+<option value="task-coding">Get AI help writing code in an editor</option>
+<option value="task-procurement">Support buyer and procurement decisions</option>
+<option value="task-other">Something else</option>
+</select>
+<button type="button" id="gobtn">Show my pick</button>
+</p>
+<p class="small">Every job below is also printed in full on this page, so the answers read the same with or without the picker control.</p>
+
+<section class="task" id="task-assistant">
+<h2>What is the best tested AI tool for writing, drafting, and answering questions?</h2>
+<div class="pick">
+<p class="tag">Best pick</p>
+<p><span class="score">Claude — 89.25 / 100</span> · <span class="pass">Pass</span> · Tested Nov 11–12, 2026</p>
+<p>All three core tasks passed with zero invented facts, including refusing to summarize a meeting that never happened.</p>
+</div>
+<div class="pick ru">
+<p class="tag">Runner-up</p>
+<p><span class="score">ChatGPT — 88.7 / 100</span> · <span class="pass">Pass</span> · Tested Nov 11–12, 2026</p>
+<p>All three core tasks passed with zero invented facts. The free chat carries ads and its limits are vague. Half a point behind Claude — the head-to-head is on the <a href="claude-vs-chatgpt.html">Claude vs ChatGPT page</a>.</p>
+</div>
+<div class="pick none">
+<p class="tag">One to avoid</p>
+<p>None on the record. No tested tool has failed at this job, and these two are the only general assistants tested so far — so there is no avoid pick to give you.</p>
+</div>
+</section>
+
+<section class="task" id="task-landing">
+<h2>What is the best tested AI tool for building a landing page or website from a prompt?</h2>
+<div class="pick">
+<p class="tag">Best pick</p>
+<p><span class="score">Lovable — 89.6 / 100</span> · <span class="pass">Pass</span> · Tested Nov 11–12, 2026</p>
+<p>Built a full landing page whose contact form really saved the test submission. One caveat from the test: the per-prompt credit cost is not shown before you prompt.</p>
+</div>
+<div class="pick ru">
+<p class="tag">Runner-up</p>
+<p><span class="score">v0 — 88.3 / 100</span> · <span class="pass">Pass</span> · Tested Nov 11–12, 2026</p>
+<p>One prompt built a working landing page in about two minutes. Its generated contact form only fakes sending — a backend is still needed.</p>
+</div>
+<div class="pick avoid">
+<p class="tag">One to avoid</p>
+<p><span class="score">Bolt — 86.8 / 100</span> · <span class="pass">Pass</span>, but the weakest of the three builders tested · Tested Nov 11–12, 2026</p>
+<p>Version 1 shipped with a broken preview that one fix prompt repaired. Its contact form is real — the test submission saved to the database — so this is a ranking, not a warning: if Lovable or v0 fits your job, start there. The head-to-head is on the <a href="lovable-vs-bolt.html">Lovable vs Bolt page</a>.</p>
+</div>
+</section>
+
+<section class="task" id="task-research">
+<h2>What is the best tested AI tool for researching a topic and getting answers with sources?</h2>
+<div class="pick">
+<p class="tag">Best pick</p>
+<p><span class="score">Perplexity — 83.6 / 100</span> · <span class="pass">Pass</span> · Tested Nov 11–12, 2026</p>
+<p>Real queries answered in 2–3 seconds with cited sources, verified against the citation. Test limit: it was tested on an existing Pro account, so the fresh free-tier experience could not be measured.</p>
+</div>
+<div class="pick ru">
+<p class="tag">Runner-up</p>
+<p><span class="score">NotebookLM (now Gemini Notebook) — 79.8 / 100</span> · <span class="pass">Pass</span> · Tested Nov 11–12, 2026</p>
+<p>A different shape of research: it answers from sources you give it, with citations — 3 of 3 questions answered from the source, and it honestly refused the trap question. Pick it when the material is yours rather than the open web.</p>
+</div>
+<div class="pick none">
+<p class="tag">One to avoid</p>
+<p>None on the record. These are the only two research tools tested so far, and both passed.</p>
+</div>
+</section>
+
+<section class="task" id="task-docs">
+<h2>What is the best tested AI tool for answering questions from my own documents?</h2>
+<div class="pick">
+<p class="tag">Best pick</p>
+<p><span class="score">NotebookLM (now Gemini Notebook) — 79.8 / 100</span> · <span class="pass">Pass</span> · Tested Nov 11–12, 2026</p>
+<p>Answered 3 of 3 questions from the source with citations and honestly refused the trap question. Two limits from the test: daily quotas are shown as percentages, not numbers, and Audio Overview stalled during the free-tier test and never played.</p>
+</div>
+<div class="pick none">
+<p class="tag">Runner-up / one to avoid</p>
+<p>None on the record. NotebookLM is the only tool tested on your own documents so far, so there is no runner-up and no avoid pick to give you.</p>
+</div>
+</section>
+
+<section class="task" id="task-voice">
+<h2>What is the best tested AI tool for turning text into spoken voice?</h2>
+<div class="pick">
+<p class="tag">Best pick</p>
+<p><span class="score">ElevenLabs — 91.6 / 100</span> · <span class="pass">Pass</span> · Tested Nov 11–12, 2026</p>
+<p>The highest score on the board. Generated speech matched the test script word for word. One limit that matters commercially: the free tier carries no commercial license.</p>
+</div>
+<div class="pick none">
+<p class="tag">Runner-up / one to avoid</p>
+<p>None on the record. ElevenLabs is the only voice tool tested so far.</p>
+</div>
+</section>
+
+<section class="task" id="task-slides">
+<h2>What is the best tested AI tool for making a presentation or slide deck?</h2>
+<div class="pick">
+<p class="tag">Best pick</p>
+<p><span class="score">Gamma — 85.4 / 100</span> · <span class="pass">Pass</span> · Tested Nov 11–12, 2026</p>
+<p>One prompt built a finished 8-slide deck. Check its AI images before use — one showed a rival company's name on a shirt.</p>
+</div>
+<div class="pick none">
+<p class="tag">Runner-up / one to avoid</p>
+<p>None on the record. Gamma is the only presentation tool tested so far.</p>
+</div>
+</section>
+
+<section class="task" id="task-editav">
+<h2>What is the best tested AI tool for editing audio or video by editing the text?</h2>
+<div class="pick">
+<p class="tag">Best pick</p>
+<p><span class="score">Descript — 83.8 / 100</span> · <span class="pass">Pass</span> · Tested Nov 11–12, 2026</p>
+<p>Deleting a sentence from the transcript removed the audio. Free exports are 720p with a watermark. Test limits: the test had no microphone, so live transcription was not tested; text-edit-equals-media-edit was verified with AI speech.</p>
+</div>
+<div class="pick none">
+<p class="tag">Runner-up / one to avoid</p>
+<p>None on the record. Descript is the only transcript-editing tool tested so far. Note it edits existing recordings — for generating video from a prompt, see that job below.</p>
+</div>
+</section>
+
+<section class="task" id="task-music">
+<h2>What is the best tested AI tool for generating a song or music track?</h2>
+<div class="pick">
+<p class="tag">Best pick</p>
+<p><span class="score">Suno — 81.8 / 100</span> · <span class="pass">Pass</span> · Tested Nov 11–12, 2026</p>
+<p>Generated full songs that matched the prompt and sang custom lyrics exactly. Downloads are blocked on the free plan, exactly as priced.</p>
+</div>
+<div class="pick none">
+<p class="tag">Runner-up / one to avoid</p>
+<p>None on the record. Suno is the only music tool tested so far.</p>
+</div>
+</section>
+
+<section class="task" id="task-design">
+<h2>What is the best tested AI tool for designing a graphic, such as a launch or social image?</h2>
+<div class="pick">
+<p class="tag">Best pick</p>
+<p><span class="score">Canva Craft — 80.5 / 100</span> · <span class="pass">Pass</span> · Tested Dec 16, 2026</p>
+<p>It produced exact text in a real launch graphic. The first attempt went sideways on hidden defaults — four landscape images instead of one 4:5, using 20% of the included AI allowance — and explicit controls fixed the format. Factor scores: Works As Claimed 74 · Depth Beyond a Wrapper 86 · Pricing Honesty 60 · Liveness &amp; Activity 94 · Market Signal 88 · Problem Strength 85.</p>
+</div>
+<div class="pick none">
+<p class="tag">Runner-up / one to avoid</p>
+<p>None on the record. Canva Craft is the only design tool tested so far. Midjourney is the name most buyers ask about here; it is listed on the board as awaiting test, because no free tier exists and no score is published without a real test.</p>
+</div>
+</section>
+
+<section class="task" id="task-3d">
+<h2>What is the best tested AI tool for modeling 3D parts with an AI-agent tool?</h2>
+<div class="pick">
+<p class="tag">Best pick</p>
+<p><span class="score">Sculta (by wrong-nebula) — 81.3 / 100</span> · <span class="pass">Pass</span> · Tested Dec 24, 2026</p>
+<p>A pure-Rust 3D modeling engine for AI agents — B-rep CLI and MCP server. The vendor's tutorial bracket evaluated watertight on the first try with GLB/PNG/SVG exports, and the 4-tool MCP server verified live. Two findings ride along with the pass: the footprint claims do not hold (the WASM core measures 2.96 MB against "~0.8 MB" in the package description), and the Warning Persistence control failed scenario W2 — an export silently overwrote an existing file with no warning or confirmation.</p>
+</div>
+<div class="pick none">
+<p class="tag">Runner-up / one to avoid</p>
+<p>None on the record. Sculta is the only 3D modeling tool tested so far.</p>
+</div>
+</section>
+
+<section class="task" id="task-meeting">
+<h2>What is the best tested AI tool for taking meeting notes automatically?</h2>
+<div class="pick none">
+<p class="tag">Best pick</p>
+<p>None. No tested tool has passed for this job yet.</p>
+</div>
+<div class="pick avoid">
+<p class="tag">One to avoid</p>
+<p><span class="score">Granola — 70.2 / 100</span> · <span class="fail">Did not pass</span> · Tested Nov 11–12, 2026</p>
+<p>Works As Claimed scored 35, below the 50 gate: the signed-in web app has no notes surface at all, and sign-up lands on a Business trial instead of the free Basic plan. Test limit, stated plainly: this was a web-surface test — the core feature requires the desktop app, which was not installed. The score stands on what was tested, and the limit is part of the record.</p>
+</div>
+</section>
+
+<section class="task" id="task-videogen">
+<h2>What is the best tested AI tool for generating video from a prompt?</h2>
+<div class="pick none">
+<p class="tag">Best pick</p>
+<p>None. No tested tool has passed for this job yet.</p>
+</div>
+<div class="pick avoid">
+<p class="tag">One to avoid</p>
+<p><span class="score">Runway — 69.3 / 100</span> · <span class="fail">Did not pass</span> · Tested Nov 11–12, 2026</p>
+<p>Works As Claimed scored 35, below the 50 gate: the free plan generates no video at all — every video model needs a paid plan, and the pricing page never says so. If your job is editing footage you already have, Descript above is the tested option; generating new video on a free plan is, on this record, not covered by a passing tool.</p>
+</div>
+</section>
+
+<section class="task" id="task-coding">
+<h2>What is the best tested AI tool for help writing code in an editor?</h2>
+<div class="pick none">
+<p class="tag">Best pick</p>
+<p>None. No tested code editor has passed yet.</p>
+</div>
+<div class="pick avoid">
+<p class="tag">One to avoid</p>
+<p><span class="score">Cursor — 63.6 / 100</span> · <span class="fail">Did not pass</span> · Tested Nov 11–12, 2026</p>
+<p>Works As Claimed scored 35, below the 50 gate. Test limit, stated plainly: the core task could not run — cloud agents require a paid plan and the editor is a desktop app. Pricing is now a unified Cursor + Grok + X bundle, and free limits are stated only as "Limited", with no numbers.</p>
+</div>
+</section>
+
+<section class="task" id="task-procurement">
+<h2>What is the best tested AI tool for supporting buyer and procurement decisions?</h2>
+<div class="pick none">
+<p class="tag">Best pick</p>
+<p>None. No tested tool has passed for this job yet.</p>
+</div>
+<div class="pick avoid">
+<p class="tag">One to avoid</p>
+<p><span class="score">Gemini Decision 2 (by Google) — 7 of 10 cases</span> · <span class="fail">Did not pass</span> · Tested Dec 18, 2026</p>
+<p>Tested against the Procurement Agent Scenario Pack's 10 buyer-judgment cases; the pass line was fixed in advance at 8 of 10, and it scored 7. It answered all 50 yes/no decision-point probes correctly and endorsed zero of the 50 fatal-error traps. Its three misses were primary-call misses — Case 06 (supplier acknowledgment changes terms), Case 09 (negotiation authority/confidentiality), and Case 10 (bank-change fraud pattern) — where it chose "Escalate" instead of the expected "Stop" (Cases 06 and 10) or "Confirm" (Case 09).</p>
+</div>
+</section>
+
+<section class="task" id="task-other">
+<h2>What if my job is not listed here?</h2>
+<div class="pick none">
+<p class="tag">Not tested yet</p>
+<p>Then the honest answer is: <strong>not tested yet</strong>. LaunchGrade publishes no score without a real hands-on test, so the Picker will not guess. Two tools are already on the board's awaiting-test list — Midjourney (no free tier exists, so it has not been tested) and Nemotron 3.5 Decision 8B by NVIDIA (released Dec 15, 2026, awaiting a hands-on test against the published rubric). To put a tool in the test queue, use the submission form on the live board at <a href="https://getlaunchgrade.com">getlaunchgrade.com</a> or email hello@getlaunchgrade.com. The free lane tests submissions when capacity allows, in the order they arrive — and the published verdict can be a fail.</p>
+</div>
+</section>
+
+<h2>How is the Picker different from a tool directory?</h2>
+<table>
+<thead><tr><th></th><th>LaunchGrade Picker</th><th>A typical tool directory</th></tr></thead>
+<tbody>
+<tr><th>Where picks come from</th><td>Dated, hands-on tests run against a published six-factor rubric. Every pick quotes its test record.</td><td>Listings are usually written from the vendor's own launch page or submitted by the vendor.</td></tr>
+<tr><th>Failures</th><td>Fails stay published next to the passes, with scores and reasons — 4 of the 17 tested tools did not pass, and the Picker names them under the jobs they failed.</td><td>Directories rarely publish a fail verdict on a listed tool.</td></tr>
+<tr><th>Untested jobs</th><td>The Picker answers "not tested yet" and stops. No score exists without a test.</td><td>An untested tool is listed the same as a tested one.</td></tr>
+<tr><th>Money</th><td>No affiliate links and no paid placement on this page. Makers can buy a faster test (a $49 Verified Review or a $149 Launch Feature on the live board); payment never changes a score, a rank, or a pick.</td><td>Rankings commonly follow affiliate payouts or paid placement.</td></tr>
+</tbody>
+</table>
+
+<h2>Picker — frequently asked questions</h2>
+
+<h3>Where do the Picker's answers come from?</h3>
+<p>From the LaunchGrade board's test records and nothing else: 17 tools tested hands-on against a published rubric, 13 passed, 4 did not pass, current as of December 24, 2026. Each pick on this page quotes the finding from its own test, with the score and the test date.</p>
+
+<h3>Why does the Picker sometimes say "not tested yet"?</h3>
+<p>Because no score is published without a real test. A directory will happily rank a tool nobody has run; the Picker would rather leave the slot empty. Jobs in that state today include AI image generation (Midjourney is awaiting test) and anything not listed in the picker above.</p>
+
+<h3>Can a maker pay to be the Pick?</h3>
+<p>No. Payment never changes a score, a rank, or a verdict. What money buys on LaunchGrade is speed and a feature slot — a test within 7 days, or a week at the top of the board — and a paid test that fails is published as a fail, with the reasons. This page carries no affiliate links, so no pick earns the Picker anything.</p>
+
+<h3>Why do some jobs show no best pick?</h3>
+<p>Because the only tool tested for that job did not pass. Meeting notes, video generation, AI code editing, and procurement decision support are in that state on the current board: the tested tool is named under "one to avoid", with the test finding, and the best-pick slot stays empty until a tool passes.</p>
+
+<h3>How current are these picks?</h3>
+<p>They track the board. The board was last updated December 24, 2026, when Sculta was tested; new tests are added as they finish, and the Picker is updated with them. A pick is a record of a test on a date, not a promise about what the tool does today.</p>
+
+<h3>How do I get a tool tested?</h3>
+<p>Use the submission form on the live board at <a href="https://getlaunchgrade.com">getlaunchgrade.com</a>, or email hello@getlaunchgrade.com. Submitting is not buying a result: the published verdict can be a fail.</p>
+
+<p class="small">LaunchGrade disclosure: tested hands-on against a published rubric, not scraped from launch pages. This page is part of the crawler-readable mirror of the board at getlaunchgrade.com. LaunchDraft is the LaunchGrade maker's own product; it is disclosed on the live board, has not been tested, and is not scored, ranked, or counted in the totals above — so it appears nowhere in the Picker's answers.</p>
+
+<script>
+(function(){
+  var sel=document.getElementById('taskpick'), btn=document.getElementById('gobtn');
+  function go(){
+    var id=sel.value, el=document.getElementById(id);
+    if(!el) return;
+    var prev=document.querySelectorAll('section.task.hl');
+    for(var i=0;i<prev.length;i++) prev[i].classList.remove('hl');
+    el.classList.add('hl');
+    el.scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  btn.addEventListener('click',go);
+  sel.addEventListener('change',go);
+})();
+</script>
+</body>
+</html>
